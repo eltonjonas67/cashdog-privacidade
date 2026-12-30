@@ -1,130 +1,281 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Política de Privacidade — Cash Dog</title>
-<style>
-  body { font-family: -apple-system, 'Segoe UI', Roboto, sans-serif; max-width: 720px;
-         margin: 0 auto; padding: 24px; line-height: 1.7; color: #222; background: #f9f9f7; }
-  h1 { color: #1B5E20; border-bottom: 3px solid #43A047; padding-bottom: 8px; }
-  h2 { color: #2E7D32; margin-top: 32px; }
-  .card { background: #fff; border-radius: 12px; padding: 20px 24px; margin: 16px 0;
-          box-shadow: 0 1px 4px rgba(0,0,0,.08); }
-  .highlight { background: #E8F5E9; border-left: 4px solid #43A047; padding: 12px 16px;
-               border-radius: 0 8px 8px 0; margin: 16px 0; }
-  a { color: #1B5E20; }
-  .footer { margin-top: 48px; font-size: 13px; color: #777; text-align: center; }
-</style>
-</head>
-<body>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <link rel="canonical" href="https://eltonjonas67.github.io/cashdog-privacidade/">
+    <title>Política de Privacidade — Cash Dog</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        line-height: 1.65;
+        background: #f5f7f3;
+        color: #20251f;
+      }
+      * { box-sizing: border-box; }
+      body { margin: 0; padding: 1.25rem; }
+      main {
+        max-width: 52rem;
+        margin: 0 auto;
+        padding: clamp(1.25rem, 5vw, 3rem);
+        background: #fff;
+        border: 1px solid #d9dfd7;
+        border-radius: 1.25rem;
+        box-shadow: 0 0.5rem 2rem #18221812;
+      }
+      h1, h2 { line-height: 1.25; }
+      h1 { margin-top: 0; font-size: clamp(1.8rem, 6vw, 2.5rem); }
+      h2 { margin-top: 2rem; font-size: 1.3rem; }
+      a { color: #176b35; text-underline-offset: 0.18em; }
+      a:focus-visible { outline: 3px solid #176b35; outline-offset: 3px; }
+      .identity { padding: 1rem; border-left: 0.3rem solid #65df3f; background: #f2f8ef; }
+      .muted { color: #4c554b; }
+      @media (prefers-color-scheme: dark) {
+        :root { background: #101410; color: #edf2eb; }
+        main { background: #1a211a; border-color: #3b463a; box-shadow: none; }
+        a { color: #8fe47e; }
+        .identity { background: #222f21; }
+        .muted { color: #c1cbbf; }
+      }
+      @media (max-width: 30rem) {
+        body { padding: 0; }
+        main { border: 0; border-radius: 0; min-height: 100vh; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Política de Privacidade — Cash Dog</h1>
+        <p class="muted"><strong>Última atualização:</strong> 30 de dezembro de 2026</p>
+        <p class="identity">
+          O Cash Dog é desenvolvido sob a marca Caramelo Tech e é destinado a
+          pessoas com 18 anos ou mais. Para tirar dúvidas ou solicitar acesso,
+          correção ou exclusão dos seus dados pessoais, escreva para
+          <a href="mailto:eltonjonas67@gmail.com">eltonjonas67@gmail.com</a>.
+          O responsável pelo aplicativo atende diretamente aos pedidos enviados
+          a esse endereço.
+        </p>
+      </header>
 
-<h1>🐶 Política de Privacidade — Cash Dog</h1>
-<p><strong>Última atualização:</strong> 23 de novembro de 2026</p>
+      <section aria-labelledby="versoes">
+        <h2 id="versoes">Versões e recursos</h2>
+        <p>
+          O Cash Dog 1.0.2 é uma versão anterior ao Cash Dog 2.0.0. As funções
+          estão separadas abaixo; os recursos e controles aplicáveis dependem
+          da versão instalada.
+        </p>
+      </section>
 
-<div class="highlight">
-  <strong>Resumo rápido:</strong> o Cash Dog <strong>não pede login, não coleta seus gastos
-  e não envia suas informações para servidores</strong>. Seus dados ficam salvos apenas no
-  seu celular. O único dado que sai do aparelho é o identificador de publicidade, usado
-  pelo SDK de anúncios (AdMob) — e você pode desativá-lo quando quiser.
-</div>
+      <section aria-labelledby="versao-102">
+        <h2 id="versao-102">Cash Dog 1.0.2</h2>
+        <p>
+          Seus registros financeiros e orçamentos ficam no aparelho, em um
+          banco de dados sem criptografia própria do aplicativo. Você pode
+          apagar despesas individualmente. Para remover os dados privados do
+          app no aparelho, limpe o armazenamento do Cash Dog nas configurações
+          do Android ou desinstale o aplicativo.
+        </p>
+        <p>
+          Ao exportar seus dados, o Cash Dog cria um arquivo CSV e abre o menu
+          de compartilhamento do Android. Esse arquivo pode permanecer no
+          aplicativo. Se você enviar uma cópia para outro app ou serviço,
+          precisará apagá-la também no destino.
+        </p>
+        <p>
+          O Cash Dog 1.0.2 usa o Google Mobile Ads para exibir anúncios. Nesta
+          versão não foi confirmado um fluxo UMP dentro do aplicativo; portanto,
+          ela não oferece uma opção própria para impedir solicitações de
+          anúncios ou a coleta de identificadores pelo SDK. O Android permite
+          alterar o identificador de publicidade nas configurações do aparelho,
+          mas isso não equivale a bloquear todos os dados do SDK.
+        </p>
+        <p>
+          O Google Mobile Ads pode receber e compartilhar com o Google o
+          endereço IP, que pode indicar a localização aproximada, interações
+          com o aplicativo e anúncios, diagnósticos e identificadores de
+          dispositivo ou conta, para publicidade, medição, análise e prevenção
+          a fraude. Os lembretes desta versão são locais. A fonte Poppins pode
+          ser obtida do Google Fonts quando não estiver disponível localmente;
+          nesse caso, o serviço pode receber dados técnicos da conexão, como o
+          endereço IP.
+        </p>
+      </section>
 
-<div class="card">
-<h2>1. Dados que NÃO coletamos</h2>
-<p>O Cash Dog foi desenhado com privacidade em primeiro lugar. Nós, da Caramelo Tech,
-<strong>não coletamos, não armazenamos e não compartilhamos</strong>:</p>
-<ul>
-  <li>Nome, e-mail, telefone ou qualquer dado de identificação</li>
-  <li>Seus gastos, orçamentos, categorias e descrições</li>
-  <li>Localização, contatos, fotos ou arquivos</li>
-  <li>Informações de pagamento ou dados bancários</li>
-</ul>
-<p>O app <strong>não possui cadastro</strong> e funciona 100% sem conta.</p>
-</div>
+      <section aria-labelledby="dados-locais">
+        <h2 id="dados-locais">Registros financeiros e armazenamento</h2>
+        <p>
+          No Cash Dog 2.0.0, receitas, despesas, valores, datas,
+          descrições, categorias, orçamentos e metas são mantidos no aparelho e
+          usados para mostrar o histórico, os cálculos e as funções locais. O
+          aplicativo não tem uma conta própria nem sincronização dos registros
+          financeiros com um servidor do Cash Dog.
+        </p>
+        <p>
+          O banco ativo usa SQLite no armazenamento privado do aplicativo. Ele
+          não usa SQLCipher nem uma chave de criptografia própria do Cash Dog.
+          O isolamento do Android não equivale à criptografia do banco e não
+          protege um aparelho desbloqueado ou comprometido.
+        </p>
+        <p>
+          O Cash Dog 2.0.0 desativa o backup automático do Android para os dados do
+          aplicativo. Backups portáteis criados pelo usuário são arquivos
+          separados do banco ativo e usam criptografia autenticada AES-256-GCM
+          com um código de recuperação. Guarde o código separadamente: sem ele,
+          o arquivo pode não ser recuperável. Arquivos exportados podem
+          permanecer no destino escolhido e ficam sujeitos aos termos desse
+          provedor.
+        </p>
+      </section>
 
-<div class="card">
-<h2>2. Onde seus dados ficam armazenados</h2>
-<p>Todos os seus registros (gastos, orçamentos, categorias) são armazenados
-<strong>exclusivamente no banco de dados local do seu dispositivo</strong> (SQLite),
-dentro do próprio app. Nenhuma informação é enviada para a nuvem ou servidores da
-Caramelo Tech.</p>
-<p>Você pode exportar seus dados a qualquer momento pelo próprio app
-(menu → Exportar backup) e apagá-los permanentemente desinstalando o app ou limpando
-os dados dele nas configurações do Android.</p>
-</div>
+      <section aria-labelledby="funcoes-locais">
+        <h2 id="funcoes-locais">Voz, leitura de recibos e Dog AI</h2>
+        <p>
+          No Cash Dog 2.0.0, a leitura de recibos usa ML Kit no dispositivo. O
+          resultado é apresentado para revisão antes de ser salvo. O Cash Dog
+          não envia deliberadamente a imagem ou o texto do recibo a um servidor
+          próprio. O Google informa que o ML Kit pode enviar ao Google
+          informações técnicas do dispositivo e do aplicativo, métricas,
+          configurações, eventos, erros e identificadores por instalação para
+          diagnósticos e análise de uso. A documentação do Google informa que
+          esses sinais são transmitidos com criptografia e não são repassados
+          pelo ML Kit a terceiros.
+        </p>
+        <p>
+          Dog AI Lite faz análises locais por regras. A função Voz solicita o
+          microfone quando é usada e chama o reconhecedor on-device do Android.
+          Se esse reconhecedor não estiver disponível, o aplicativo informa que
+          a função está indisponível e não troca para o reconhecedor genérico.
+          O código do Cash Dog não envia o áudio a um servidor próprio. O
+          serviço do sistema ou do fabricante ainda pode ter operação técnica
+          própria, que não foi verificada por teste de rede.
+        </p>
+      </section>
 
-<div class="card">
-<h2>3. Dados coletados por SDK de terceiros (Google AdMob)</h2>
-<p>O Cash Dog exibe anúncios por meio do <strong>Google AdMob</strong> (SDK de terceiros).
-Para funcionar, o AdMob pode coletar:</p>
-<ul>
-  <li><strong>Identificadores do dispositivo</strong> (ID de publicidade / Advertising ID)</li>
-  <li>Informações técnicas do aparelho (modelo, versão do sistema, idioma)</li>
-  <li>Endereço IP (para segmentação regional de anúncios)</li>
-</ul>
-<p><strong>Finalidade:</strong> exibir, segmentar e medir anúncios.</p>
-<p>Essa coleta é feita pelo Google, está sujeita à
-<a href="https://policies.google.com/privacy" target="_blank">Política de Privacidade do Google</a>
-e <strong>nunca inclui seus registros de gastos</strong> nem qualquer conteúdo que você
-digita no app.</p>
-<p><strong>Seu controle:</strong> você pode redefinir ou excluir o ID de publicidade a
-qualquer momento em <em>Configurações → Google → Anúncios</em> do seu Android, sem
-prejudicar o funcionamento do app.</p>
-</div>
+      <section aria-labelledby="anuncios">
+        <h2 id="anuncios">Anúncios e consentimento</h2>
+        <p>
+          <strong>Cash Dog 1.0.2.</strong> Na análise dessa versão, não foi
+          confirmado um formulário de consentimento de anúncios dentro do app.
+          Por isso, não descrevemos um controle próprio para impedir os pedidos
+          de anúncio nessa versão. As configurações de anúncios do Android podem
+          mudar ou limitar o identificador de publicidade, mas isso não bloqueia
+          todos os dados técnicos que um SDK de anúncios pode processar.
+        </p>
+        <p>
+          <strong>Cash Dog 2.0.0+4, teste interno.</strong> A análise desse APK
+          também não confirmou o formulário de consentimento do Google (UMP).
+          Isso não permite afirmar que todas as instalações com o nome 2.0.0
+          ofereçam opções de consentimento. O Google Mobile Ads pode processar
+          endereço IP, que pode indicar localização aproximada, interações com
+          o app e anúncios, diagnósticos e identificadores técnicos. Escolher
+          anúncios não personalizados não significa bloquear todos esses dados.
+          Os pedidos de anúncio não incluem seus registros financeiros para
+          segmentação.
+        </p>
+        <p>
+          <strong>Atualização futura.</strong> O código-fonte preparado para uma
+          próxima atualização contém uma integração UMP. Se esse fluxo estiver
+          incluído e configurado na versão distribuída, o formulário poderá ser
+          apresentado quando exigido e os anúncios só serão solicitados quando
+          o UMP permitir. O código também prevê que o Premium não receba anúncios
+          nem gere pedidos de anúncio. Essas condições ainda precisam ser
+          confirmadas no artefato final e não são uma promessa sobre o APK
+          2.0.0+4 ou sobre outras versões já distribuídas. Os controles de
+          anúncios não desligam a coleta de outros SDKs.
+        </p>
+      </section>      <section aria-labelledby="assinaturas">
+        <h2 id="assinaturas">Google Play, assinaturas e RevenueCat</h2>
+        <p>
+          Quando as ofertas Premium estão configuradas e disponíveis, o Google
+          Play processa o checkout e os meios de pagamento. O RevenueCat é usado
+          para carregar ofertas, validar o acesso associado à assinatura,
+          consultar o estado da compra e restaurar compras. O histórico de
+          compras e os dados de assinatura são diferentes dos lançamentos
+          financeiros que você registra no Cash Dog; os lançamentos não são
+          enviados como dados de assinatura. Conforme a documentação do
+          fornecedor, o histórico de compras também pode ser usado para análises
+          relacionadas ao serviço. O RevenueCat pode processar o IP da conexão
+          para determinar o país aproximado.
+        </p>
+        <p>
+          O RevenueCat recebe identificadores e informações de transação
+          necessários para associar e validar o acesso. O aplicativo não fornece
+          um App User ID próprio ao SDK; o SDK pode gerar um identificador
+          pseudônimo. Esse identificador não deve ser entendido como garantia de
+          anonimato completo. O Cash Dog não recebe o número completo do cartão
+          usado no Google Play. Os lançamentos de receitas e despesas locais não
+          são enviados ao RevenueCat.
+        </p>
+      </section>
 
-<div class="card">
-<h2>4. Permissões utilizadas</h2>
-<ul>
-  <li><strong>Internet:</strong> necessária para exibir anúncios via AdMob</li>
-  <li><strong>Notificações:</strong> usadas apenas para o lembrete diário opcional de
-  registro de gastos (você ativa/desativa no app)</li>
-  <li><strong>Acesso a arquivos:</strong> usado apenas quando você exporta ou importa
-  backup (CSV), por sua própria ação</li>
-</ul>
-<p>O Cash Dog <strong>não usa localização, câmera, microfone, contatos ou SMS</strong>.</p>
-</div>
+      <section aria-labelledby="acesso-exclusao">
+        <h2 id="acesso-exclusao">Acesso, correção e exclusão</h2>
+        <p>
+          Seus registros financeiros ficam no aparelho até você apagá-los. Use
+          os controles da versão instalada para remover registros individuais;
+          para remover os dados privados do app daquele aparelho, limpe o
+          armazenamento do Cash Dog nas configurações do Android ou desinstale
+          o aplicativo. Essas ações não apagam cópias exportadas que você tenha
+          salvo ou compartilhado em outros locais.
+        </p>
+        <p>
+          Para apagar uma cópia exportada, remova o arquivo no destino em que
+          ele foi salvo; confira também a lixeira, o histórico de versões ou as
+          cópias de segurança que esse provedor possa manter. O Cash Dog não
+          consegue apagar essas cópias por meio da exclusão do registro local.
+        </p>
+        <p>
+          Para solicitar acesso, correção ou exclusão de dados mantidos por
+          terceiros, escreva para o endereço de contato desta política. Não
+          envie senhas, dados de cartão, extratos bancários nem recibos
+          completos. Se o pedido envolver uma assinatura Google Play, informe,
+          se disponível, o identificador da transação mostrado no pedido da
+          loja (formato GPA), o produto e uma data aproximada da compra. Esse
+          identificador permite localizar a compra no painel do RevenueCat;
+          não é necessário enviar dados do cartão.
+        </p>
+        <p>
+          O Cash Dog não envia seu e-mail ao RevenueCat e não mostra o App User
+          ID na tela. Por isso, o e-mail sozinho pode não permitir localizar um
+          perfil pseudônimo de RevenueCat que não tenha compra associada. O
+          responsável atende diretamente aos pedidos e pode orientar você sobre
+          os canais dos fornecedores, mas não promete exclusão total ou
+          imediata de registros mantidos por terceiros.
+        </p>
+        <p>
+        <p>
+          Usamos seu endereço de e-mail, o conteúdo da mensagem e os dados que
+          você informar sobre a compra para atender ao seu pedido. Em até 90
+          dias após o encerramento do atendimento, movemos a conversa para a
+          Lixeira do Gmail, onde ela pode permanecer por mais 30 dias. Se houver
+          uma obrigação legal ou uma disputa em andamento, mantemos apenas os
+          dados necessários enquanto esse motivo existir.
+        </p>          A exclusão de um perfil no RevenueCat remove os dados daquele perfil
+          e seu histórico de compras no RevenueCat de forma assíncrona. Ela não
+          cancela uma assinatura Google Play nem apaga o histórico mantido pelo
+          Google. Se uma compra ainda ativa for restaurada ou sincronizada
+          depois, os registros do RevenueCat podem ser recriados. Gerencie ou
+          cancele a assinatura na Google Play. Os serviços podem manter dados
+          conforme suas próprias políticas e obrigações, sem um prazo único que
+          possamos informar aqui.
+        </p>
+      </section>
 
-<div class="card">
-<h2>5. Compartilhamento de dados</h2>
-<p>A Caramelo Tech <strong>não compartilha dados com terceiros</strong>. O único
-processamento externo é o realizado pelo Google AdMob, descrito na seção 3.</p>
-</div>
-
-<div class="card">
-<h2>6. Segurança</h2>
-<p>Os dados que trafegam para o SDK de anúncios são transmitidos por conexões
-criptografadas (HTTPS). Os dados locais do app ficam no armazenamento privado do
-aplicativo, inacessíveis a outros apps no seu aparelho.</p>
-</div>
-
-<div class="card">
-<h2>7. Seus direitos (LGPD)</h2>
-<p>Nos termos da Lei Geral de Proteção de Dados (Lei nº 13.709/2018), você tem direito à
-confirmação, ao acesso e à eliminação de dados pessoais. Como <strong>não armazenamos
-nenhum dado pessoal seu em servidores</strong>, a eliminação é feita por você diretamente
-no dispositivo (limpeza de dados do app ou desinstalação), de forma imediata e completa.</p>
-<p>Para dúvidas sobre esta política ou sobre dados tratados pelo SDK de anúncios,
-entre em contato:</p>
-<p>📧 <a href="mailto:eltonjonas67@gmail.com">eltonjonas67@gmail.com</a></p>
-</div>
-
-<div class="card">
-<h2>8. Crianças</h2>
-<p>O Cash Dog é direcionado a maiores de 18 anos e <strong>não coleta
-intencionalmente dados de crianças</strong>. Como não realizamos nenhuma coleta de
-dados pessoais, nenhuma informação de menores é obtida pelo app.</p>
-</div>
-
-<div class="card">
-<h2>9. Alterações desta política</h2>
-<p>Se esta política for alterada, a versão atualizada será publicada nesta mesma página,
-com a data de atualização revisada. Recomendamos a consulta periódica.</p>
-</div>
-
-<div class="footer">
-  <p>Cash Dog — Controle de Gastos · Desenvolvido por Caramelo Tech</p>
-  <p>© 2026 Caramelo Tech. Todos os direitos reservados.</p>
-</div>
-
-</body>
+      <section aria-labelledby="terceiros">
+        <h2 id="terceiros">Políticas dos fornecedores</h2>
+        <ul>
+          <li><a href="https://policies.google.com/privacy">Privacidade do Google</a></li>
+          <li><a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Divulgação de dados do Google Mobile Ads</a></li>
+          <li><a href="https://developers.google.com/admob/flutter/privacy?hl=pt-br">Privacidade e consentimento UMP</a></li>
+          <li><a href="https://developers.google.com/ml-kit/android-data-disclosure">Divulgação de dados do ML Kit</a></li>
+          <li><a href="https://www.revenuecat.com/privacy">Privacidade do RevenueCat</a></li>
+          <li><a href="https://play.google.com/intl/pt-BR_br/about/play-terms/">Termos do Google Play</a></li>
+        </ul>
+      </section>
+      <p class="muted">Esta política se aplica conforme os recursos presentes na versão instalada do Cash Dog.</p>
+    </main>
+  </body>
 </html>
